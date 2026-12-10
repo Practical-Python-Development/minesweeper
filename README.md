@@ -9,12 +9,11 @@ git clone https://github.com/Practical-Python-Development/minesweeper.git
 cd minesweeper
 python3 -m venv venv
 source venv/bin/activate   # On Windows: venv\Scripts\activate
-pip install -r requirements.txt   # requirements.txt contains: pygame
 ```
 
 ## Usage
 ```bash
-python src/main.py
+uv run src/main.py
 ```
 
 ## Project steps:

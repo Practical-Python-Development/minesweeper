@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=75.3.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "minesweeper"
+version = "0.1.0"
+description = "Small Pygame demo using pygame"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [
+  { name = "Jon Petersen", email = "jon.petersen@web.de" }
+]
+dependencies = [
+    "pygame>=2.6.1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+  "ruff",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

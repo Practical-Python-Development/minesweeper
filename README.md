@@ -7,13 +7,11 @@ minesweeper clone.
 ```bash
 git clone https://github.com/Practical-Python-Development/minesweeper.git
 cd minesweeper
-python3 -m venv venv
-source venv/bin/activate   # On Windows: venv\Scripts\activate
 ```
 
 ## Usage
 ```bash
-uv run src/main.py
+uv run src/minesweeper/main.py
 ```
 
 ## Project steps:
